@@ -84,4 +84,4 @@ Synthetic tumour-burden data (5 % multiplicative noise, fixed seed) are generate
 
 ## License
 
-Add a licence of your choice (for example MIT) before publishing.
+Released under the [MIT License](LICENSE).
